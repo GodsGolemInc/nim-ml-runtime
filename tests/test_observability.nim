@@ -2,7 +2,7 @@
 
 import unittest
 import std/[options, times, tables, json, strutils]
-import ../src/nimml_runtime/observability
+import ../src/ml_runtime/observability
 
 suite "Observability Creation":
   test "create default observability":

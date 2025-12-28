@@ -4,7 +4,7 @@
 ## Considers worker capabilities and data locality.
 
 import std/[tables, options, times, hashes, algorithm, sequtils, strutils]
-import nimml_core
+import ml_core
 import ./tensor_store
 
 type

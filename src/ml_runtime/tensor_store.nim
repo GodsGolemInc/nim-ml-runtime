@@ -4,7 +4,7 @@
 ## Manages tensor data storage, location tracking, and transfer.
 
 import std/[tables, options, times, hashes, sequtils]
-import nimml_core
+import ml_core
 
 type
   TensorStoreError* = object of CatchableError

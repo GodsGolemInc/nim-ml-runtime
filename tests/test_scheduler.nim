@@ -2,9 +2,9 @@
 
 import unittest
 import std/[options, times, tables]
-import nimml_core
-import ../src/nimml_runtime/tensor_store
-import ../src/nimml_runtime/scheduler
+import ml_core
+import ../src/ml_runtime/tensor_store
+import ../src/ml_runtime/scheduler
 
 # Helper to create TensorData with unique content
 var tensorCounter {.global.} = 0

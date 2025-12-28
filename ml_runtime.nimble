@@ -3,13 +3,13 @@
 version       = "0.0.4"
 author        = "jasagiri"
 description   = "ML Runtime - tensor management, scheduling, and observability"
-license       = "MIT"
+license       = "Apache-2.0"
 srcDir        = "src"
 
 # Dependencies
 
 requires "nim >= 2.0.0"
-requires "nimml_core >= 0.0.4"
+requires "ml_core >= 0.0.4"
 
 # Tasks
 task test, "Run tests":

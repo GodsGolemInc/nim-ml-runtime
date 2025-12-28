@@ -7,10 +7,10 @@
 ## v0.0.3: Observability (metrics, tracing, audit)
 ## v0.0.4: Collectives (AllReduce, AllGather, etc.)
 
-import nimml_runtime/tensor_store
-import nimml_runtime/scheduler
-import nimml_runtime/observability
-import nimml_runtime/collectives
+import ml_runtime/tensor_store
+import ml_runtime/scheduler
+import ml_runtime/observability
+import ml_runtime/collectives
 
 export tensor_store
 export scheduler

@@ -2,8 +2,8 @@
 
 import unittest
 import std/[options, times]
-import nimml_core
-import ../src/nimml_runtime/tensor_store
+import ml_core
+import ../src/ml_runtime/tensor_store
 
 # Helper to create TensorData with unique content
 var tensorCounter {.global.} = 0

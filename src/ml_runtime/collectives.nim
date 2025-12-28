@@ -4,7 +4,7 @@
 ## Provides AllReduce, AllGather, ReduceScatter, Broadcast.
 
 import std/[tables, options, times, hashes]
-import nimml_core
+import ml_core
 import ./tensor_store
 
 type
