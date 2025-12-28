@@ -1,6 +1,6 @@
 # Package
 
-version       = "0.0.2"
+version       = "0.0.3"
 author        = "jasagiri"
 description   = "ML Runtime - tensor management, scheduling, and observability"
 license       = "MIT"
@@ -15,3 +15,4 @@ requires "nimml_core >= 0.0.4"
 task test, "Run tests":
   exec "nim c -r --path:../nim-ml-core/src tests/test_tensor_store.nim"
   exec "nim c -r --path:../nim-ml-core/src tests/test_scheduler.nim"
+  exec "nim c -r tests/test_observability.nim"
